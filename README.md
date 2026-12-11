@@ -6,6 +6,6 @@
 - Prize: $2, 10 paid places. Entry fee: $0, verified free (`entryFeeUsd: null`, 12 Dec 2026).
 - Deadline: 16 Dec 2026 06:00 WIB.
 
-Run-length encodes each line with one regex replace. Reads `/input/<id>.in`, writes `/output/<id>.out`. Node.js 22 built-ins only.
+Run-length encodes each line of capital letters with one regex replace, then drops the count line. Reads `/input/<id>.in`, writes `/output/<id>.out`. Node.js 22 built-ins only, no network.
 
 MIT License.
