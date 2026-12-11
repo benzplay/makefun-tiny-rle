@@ -8,4 +8,4 @@
 
 Run-length encodes each line with one regex replace. Reads `/input/<id>.in`, writes `/output/<id>.out`. Node.js 22 built-ins only.
 
-MIT license.
+MIT License.
